@@ -1,0 +1,31 @@
+.grid {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+/* Grid responsivo para cards de filmes */
+.movieGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+  .grid,
+  .movieGrid {
+    gap: 1rem;
+    margin-top: 1.5rem;
+  }
+  
+  .movieGrid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .movieGrid {
+    grid-template-columns: 1fr;
+  }
+}
